@@ -1,8 +1,7 @@
 <?php
-    session_start();
+session_start();
 
-    $_SESSION['logout'] = "";
+$_SESSION['logout'] = "";
 
-    header('Location: login.php');
-    exit;
-?>
+header('Location: login.php');
+exit;

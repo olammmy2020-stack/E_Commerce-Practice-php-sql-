@@ -1,4 +1,3 @@
-
 <!-- Mobile Navbar -->
 <nav class="navbar navbar-dark bg-dark d-lg-none w-100">
 
@@ -9,8 +8,8 @@
         </a>
 
         <button class="navbar-toggler" type="button"
-                data-bs-toggle="offcanvas"
-                data-bs-target="#mobileSidebar">
+            data-bs-toggle="offcanvas"
+            data-bs-target="#mobileSidebar">
 
             <span class="navbar-toggler-icon"></span>
 
@@ -22,17 +21,17 @@
 
 <!-- Mobile Sidebar -->
 <div class="offcanvas offcanvas-start text-bg-dark"
-     tabindex="-1"
-     id="mobileSidebar"
-     style="width: 250px;">
+    tabindex="-1"
+    id="mobileSidebar"
+    style="width: 250px;">
 
     <div class="offcanvas-header">
 
         <h5 class="offcanvas-title fw-bold">AERON</h5>
 
         <button type="button"
-                class="btn-close btn-close-white"
-                data-bs-dismiss="offcanvas">
+            class="btn-close btn-close-white"
+            data-bs-dismiss="offcanvas">
         </button>
 
     </div>

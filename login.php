@@ -71,7 +71,7 @@
                 </div>
             </div>
        <!-- Right -->
-            <div class="container bg-white rounded col-md-7">
+            <div class="container bg-wFite rounded col-md-7">
                 <h1 class="text-center text-dark mt-2">Log-in</h1>
                 <?php 
                     if(isset($_SESSION['fail'])){

@@ -1,4 +1,3 @@
-
 <?php @session_start(); ?>
 
 <!DOCTYPE html>
@@ -12,35 +11,36 @@
     <link href="../img/icon.png" type="image/png" rel="icon">
 
 </head>
+
 <body>
 
-<?php 
+    <?php
     include('../function/database.php');
 
     $sql_sale = "SELECT SUM(order_price) as total_price FROM order_tb";
     $query_sale = $conn->query($sql_sale);
-    $sale = $query_sale -> fetch_assoc();
-    
+    $sale = $query_sale->fetch_assoc();
+
     $total_price = $sale['total_price'];
 
     $sql_order = "SELECT COUNT(*) as total_order FROM order_tb";
     $query_order = $conn->query($sql_order);
-    $order = $query_order -> fetch_assoc();
+    $order = $query_order->fetch_assoc();
 
-    $total_order= $order['total_order'];
+    $total_order = $order['total_order'];
 
     $sql_user = "SELECT COUNT(*) as total_user FROM user_tb";
     $query_user = $conn->query($sql_user);
-    $user = $query_user -> fetch_assoc();
+    $user = $query_user->fetch_assoc();
 
     $total_user = $user['total_user'];
 
     $sql_pend = "SELECT COUNT(*) as total_nofi FROM nofi_tb WHERE status_id = 3 ";
     $query_pend = $conn->query($sql_pend);
-    $pend = $query_pend -> fetch_assoc();
+    $pend = $query_pend->fetch_assoc();
 
     $total_pend = $pend['total_nofi'];
-?>
+    ?>
 
     <div class="d-flex min-vh-100">
 
@@ -52,9 +52,9 @@
 
             <main class="container-fluid p-4">
 
-            <h1 class="fw-bolder">DASHBOARD</h1>
-             
-            <hr>
+                <h1 class="fw-bolder">DASHBOARD</h1>
+
+                <hr>
 
                 <div class="container">
                     <div class="row g-2">
@@ -105,44 +105,44 @@
                             </div>
                         </div>
                     </div>
-                    
+
                     <div class="container-fluid mt-4">
-                    <div class="row g-4">
+                        <div class="row g-4">
 
-                        <!-- Bar Chart -->
-                        <div class="col-lg-7">
-                            <div class="chart-container">
+                            <!-- Bar Chart -->
+                            <div class="col-lg-7">
+                                <div class="chart-container">
 
-                                <h5 class="chart-title">
-                                    Top Sales Products
-                                </h5>
+                                    <h5 class="chart-title">
+                                        Top Sales Products
+                                    </h5>
 
-                                <div class="chart-wrapper">
-                                    <canvas id="bar"></canvas>
+                                    <div class="chart-wrapper">
+                                        <canvas id="bar"></canvas>
+                                    </div>
+
                                 </div>
-
                             </div>
-                        </div>
 
-                        <!-- Pie Chart -->
-                        <div class="col-lg-5">
-                            <div class="chart-container">
+                            <!-- Pie Chart -->
+                            <div class="col-lg-5">
+                                <div class="chart-container">
 
-                                <h5 class="chart-title">
-                                    Sales Distribution
-                                </h5>
+                                    <h5 class="chart-title">
+                                        Sales Distribution
+                                    </h5>
 
-                                <div class="chart-wrapper">
-                                    <canvas id="pie"></canvas>
+                                    <div class="chart-wrapper">
+                                        <canvas id="pie"></canvas>
+                                    </div>
+
                                 </div>
-
                             </div>
-                        </div>
 
+                        </div>
                     </div>
                 </div>
-                </div>
-                  
+
             </main>
 
         </div>
@@ -153,7 +153,7 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
     <script>
-      // Bar Chart
+        // Bar Chart
         const bar = document.getElementById('bar');
 
         new Chart(bar, {
@@ -244,7 +244,7 @@
                 }
             }
         });
-        
+
         const line = document.getElementById('line');
 
         new Chart(line, {
@@ -282,4 +282,5 @@
         });
     </script>
 </body>
+
 </html>

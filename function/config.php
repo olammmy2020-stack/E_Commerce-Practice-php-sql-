@@ -1,3 +1,3 @@
-<?php 
-    define('base', '/AERON/');
+<?php
+define('base', '/AERON/');
 ?>

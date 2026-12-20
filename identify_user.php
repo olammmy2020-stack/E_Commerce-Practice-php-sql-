@@ -1,22 +1,24 @@
 <?php @session_start(); ?>
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Verification</title>
     <link href="img/icon.png" type="image/png" rel="icon">
 </head>
+
 <body>
-    <?php include('nav.php');?>
-<section> 
-    <form action="function/verify_user.php" method="POST"> 
-        <div class="container border mt-3 mb-3 rounded shadow-aqua border-0 col-md-4 col-11">
+    <?php include('nav.php'); ?>
+    <section>
+        <form action="function/verify_user.php" method="POST">
+            <div class="container border mt-3 mb-3 rounded shadow-aqua border-0 col-md-4 col-11">
                 <h1 class="text-center m-2">Verification</h1>
-            <hr>
-            <?php 
-                if(isset($_SESSION['notmatch'])){
-                    echo'
+                <hr>
+                <?php
+                if (isset($_SESSION['notmatch'])) {
+                    echo '
                         <div class="container mt-2">
                             <div class="alert alert-dismissible alert-danger fw-semibold" role="alert" id="myAlert">
                                     Information is not match!
@@ -26,38 +28,39 @@
                     ';
                     unset($_SESSION['notmatch']);
                 }
-            ?>
+                ?>
                 <div class="row">
                     <div class="col-md-12">
-                    <label for="username" class="text-muted fw-semibold">Username</label>
-                    <input type="text"
-                    class="form-control"
-                    name="username"
-                    id="username"
-                    required
-                    placeholder="Enter username">
-                </div>
-                <div class="col-md-12">
-                    <label for="dob" class="text-muted fw-semibold">Date of birth</label>
-                    <input type="date"
-                    class="form-control"
-                    name="dob"
-                    id="dob"
-                    required>
-                </div>
-                <div class="text-center m-2">
-                    <button class="btn btn-dark">Confirm</button>
+                        <label for="username" class="text-muted fw-semibold">Username</label>
+                        <input type="text"
+                            class="form-control"
+                            name="username"
+                            id="username"
+                            required
+                            placeholder="Enter username">
+                    </div>
+                    <div class="col-md-12">
+                        <label for="dob" class="text-muted fw-semibold">Date of birth</label>
+                        <input type="date"
+                            class="form-control"
+                            name="dob"
+                            id="dob"
+                            required>
+                    </div>
+                    <div class="text-center m-2">
+                        <button class="btn btn-dark">Confirm</button>
+                    </div>
                 </div>
             </div>
-        </div>
-    </form>
-</section>
-<!-- Footer -->
- <?php include('footer.php'); ?>
-<script>
-    setTimeout(() => {
-        document.getElementById("myAlert").remove();
-    }, 3000);
-</script>
+        </form>
+    </section>
+    <!-- Footer -->
+    <?php include('footer.php'); ?>
+    <script>
+        setTimeout(() => {
+            document.getElementById("myAlert").remove();
+        }, 3000);
+    </script>
 </body>
+
 </html>

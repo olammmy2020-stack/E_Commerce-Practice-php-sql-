@@ -21,12 +21,11 @@ unset($_SESSION['payment']);
     $querys = $conn->query($sqls);
     ?>
     <!-- BEST SALE -->
-    <section id="products" class="bg-body-secondary py-5">
-        <div class="container">
-            <h2 class="section-title text-center text-dark mb-5">
+    <section id="products" class="bg-gray py-5">
+        <div class="container border border-2 border-info rounded shadow-blue p-3 col-md-12 col-11">
+            <h1 class="section-title text-center text-white mb-3">
                 BEST SELLERS
-            </h2>
-
+            </h1>
             <div class="row g-4">
                 <?php while ($rows = $querys->fetch_assoc()) { ?>
                     <div class="col-12 col-md-3">
@@ -49,7 +48,7 @@ unset($_SESSION['payment']);
 
     <!-- Product -->
     <section id="product">
-        <div class="container mb-5 mt-3">
+        <div class="container col-11 col-md-12 mb-5 mt-3 bg-secondary-subtle rounded p-3 shadow-blue">
             <?php
             date_default_timezone_set("Asia/Bangkok");
 

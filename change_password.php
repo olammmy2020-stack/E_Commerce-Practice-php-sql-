@@ -16,13 +16,12 @@
     ?>
     <section>
         <form action="function/update_password.php" method="POST">
-            <div class="container border-0 mt-3 rounded shadow-aqua col-md-4">
-                <h1 class="text-center m-2">Change password</h1>
-                <hr>
+            <div class="container border border-2 border-info mt-3 rounded shadow-blue bg-dark-blue col-md-4 p-3">
                 <input type="hidden" value="<?= $user_id ?>" name="id">
-                <div class="row">
+                <div class="row m-3 g-3">
+                    <h1 class="text-center text-white">CHANGE PASSWORD</h1>
                     <div class="col-md-12">
-                        <label for="password" class="text-muted fw-semibold">Password</label>
+                        <label for="password" class="text-gray fw-semibold">Password</label>
                         <input type="password"
                             class="form-control"
                             name="password"
@@ -30,9 +29,8 @@
                             required
                             placeholder="Enter password">
                     </div>
-                    <div class="row">
                         <div class="col-md-12">
-                            <label for="password" class="text-muted fw-semibold">Confirm password</label>
+                            <label for="password" class="text-gray fw-semibold">Confirm password</label>
                             <input type="password"
                                 class="form-control"
                                 id="Confirmpassword"
@@ -41,12 +39,12 @@
                             <!-- show password -->
                             <div class="form-check">
                                 <input type="checkbox" class="form-check-input" id="showPassword">
-                                <label for="showPassword" class="form-check-label">Show password</label>
+                                <label for="showPassword" class="form-check-label text-gray fw-semibold">Show password</label>
                             </div>
                         </div>
                         <div class="text-center" id="Msg"></div>
                         <div class="text-center m-2">
-                            <button id="Submit" class="btn btn-dark">Confirm</button>
+                            <button id="Submit" class="btn btn-info text-white fw-semibold">CONFIRM</button>
                         </div>
                     </div>
                 </div>

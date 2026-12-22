@@ -19,8 +19,8 @@
     $row = $query->fetch_assoc();
     ?>
     <section>
-        <div class="container-fluid bg-light p-3 mb-3 position-relative">
-            <div class="container col-md-12 rounded">
+        <div class="container-fluid p-3 mb-3 position-relative">
+            <div class="container col-md-12 rounded shadow-blue border-2 border border-info">
                 <div class="row ">
                     <!-- IMAGE -->
                     <div class="container p-2 col-md-6">
@@ -31,22 +31,22 @@
                     </div>
                     <!-- detail -->
                     <div class="container p-2 col-md-6">
-                        <p class="fs-2"><?= $row['product_name'] ?></p>
-                        <p><?= $row['cate'] ?></p>
-                        <h3 class="fw-bolder text-dark">฿<?= number_format($row['product_price']) ?></h3>
+                        <p class="fs-2 fw-bolder text-white"><?= $row['product_name'] ?></p>
+                        <p class="fs-6 text-white"><?= $row['cate'] ?></p>
+                        <h3 class="fw-bolder text-white">฿<?= number_format($row['product_price']) ?></h3>
                         <div>
                             <input type="radio" class="btn-check" name="1" id="white" autocomplete="off">
-                            <label for="white" class="btn btn-outline-dark">White</label>
+                            <label for="white" class="btn btn-light fw-semibold">WHITE</label>
                             <input type="radio" class="btn-check" name="1" id="black" autocomplete="off">
-                            <label for="black" class="btn btn-outline-dark">Black</label>
+                            <label for="black" class="btn btn-dark fw-semibold">BLACK</label>
                         </div>
                         <div class="d-flex">
-                            <hr class="flex-grow-1">
-                            <span class="px-3 fw-semibold text-muted">Product details</span>
-                            <hr class="flex-grow-1">
+                            <hr class="flex-grow-1 text-white">
+                            <span class="px-3 fw-semibold text-gray">Product details</span>
+                            <hr class="flex-grow-1 text-white">
                         </div>
                         <div>
-                            <p class="text-secondary mx-5 overflow-auto"><?= $row['product_des'] ?></p>
+                            <p class="text-gray mx-5 overflow-auto"><?= $row['product_des'] ?></p>
                         </div>
                         <hr>
                         <div class="text-end">
@@ -58,7 +58,7 @@
                 </div>
             </div>
         </div>
-        <div class="container">
+        <div class="container bg-secondary-subtle rounded mb-5 mt-3 p-3 shadow-blue">
             <h3 class="fw-bolder text-center">FOR YOU</h3>
             <!-- recommend product -->
             <?php

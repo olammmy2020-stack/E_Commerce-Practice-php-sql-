@@ -13,9 +13,7 @@
     <?php include('nav.php'); ?>
     <section>
         <form action="function/verify_user.php" method="POST">
-            <div class="container border mt-3 mb-3 rounded shadow-aqua border-0 col-md-4 col-11">
-                <h1 class="text-center m-2">Verification</h1>
-                <hr>
+            <div class="container border mt-3 mb-3 rounded shadow-blue border-2 border-info bg-dark-blue col-md-4 col-11 p-3">
                 <?php
                 if (isset($_SESSION['notmatch'])) {
                     echo '
@@ -29,9 +27,10 @@
                     unset($_SESSION['notmatch']);
                 }
                 ?>
-                <div class="row">
+                <div class="row m-3 g-3">
+                    <h1 class="text-center text-white fw-bolder m-2">VERIFICATION</h1>
                     <div class="col-md-12">
-                        <label for="username" class="text-muted fw-semibold">Username</label>
+                        <label for="username" class="text-gray fw-semibold">Username</label>
                         <input type="text"
                             class="form-control"
                             name="username"
@@ -40,15 +39,15 @@
                             placeholder="Enter username">
                     </div>
                     <div class="col-md-12">
-                        <label for="dob" class="text-muted fw-semibold">Date of birth</label>
+                        <label for="dob" class="text-gray fw-semibold">Date of birth</label>
                         <input type="date"
                             class="form-control"
                             name="dob"
                             id="dob"
                             required>
                     </div>
-                    <div class="text-center m-2">
-                        <button class="btn btn-dark">Confirm</button>
+                    <div class="text-center mt-3">
+                        <button class="btn btn-info text-white fw-semibold">CONFIRM</button>
                     </div>
                 </div>
             </div>

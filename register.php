@@ -188,7 +188,9 @@
 
         });
 
-    
+    setTimeout(() => {
+        document.getElementById("myAlert").remove();
+    },3000)
     </script>
 </body>
 

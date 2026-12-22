@@ -130,8 +130,8 @@
 
 
     <!-- Products -->
-    <section id="products" class="container py-5">
-
+    <section id="products" class="bg-white py-5">
+        <div class="container">
         <h2 class="section-title text-center mb-5">
             BEST SELLERS
         </h2>
@@ -162,6 +162,7 @@
                     </div>
                 </div>
             <?php } ?>
+        </div>
         </div>
     </section>
 

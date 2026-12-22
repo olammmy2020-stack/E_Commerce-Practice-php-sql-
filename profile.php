@@ -48,31 +48,31 @@ if (!isset($_SESSION['user_id'])) {
         }
         ?>
         <form action="function/update_profile.php" method="POST" enctype="multipart/form-data">
-            <div class="container flex-column flex-md-row mt-2 col-11 rounded shadow-aqua col-md-6">
-                <h1 class="text-center text-dark mt-2">Profile</h1>
-                <div class="row m-3">
+            <div class="container mt-3 border border-2 border-info col-11 rounded shadow-blue col-md-5">
+                <div class="row m-3 g-3">
+                <h1 class="text-center text-white fw-bolder">PROFILE</h1>
                     <div class="text-center ">
                         <img src="function/upload/<?= $user['user_img'] ?>" width="150px" height="150px" style="border-radius: 50%;">
                     </div>
                     <input type="hidden" name="id" value="<?= $user_id ?>">
                     <div class="col-md-4"></div>
-                    <div class="col-md-4 mt-2">
+                    <div class="col-md-4">
                         <input type="file"
                             class="form-control"
                             name="img">
                     </div>
                     <div class="col-md-4"></div>
 
-                    <div class="col-md-6 mt-2">
-                        <label class="text-secondary fw-semibold">Username</label>
+                    <div class="col-md-6">
+                        <label class="text-gray fw-semibold">Username</label>
                         <input type="text"
                             class="form-control text-muted"
                             value="<?= $user['user_name'] ?>"
                             readonly>
                     </div>
 
-                    <div class="col-md-6 mt-2">
-                        <label class="text-secondary fw-semibold">Email address</label>
+                    <div class="col-md-6">
+                        <label class="text-gray fw-semibold">Email address</label>
                         <input type="email"
                             class="form-control text-muted"
                             value="<?= $user['user_email'] ?>"
@@ -80,31 +80,31 @@ if (!isset($_SESSION['user_id'])) {
                     </div>
 
                     <div class="col-md-12 mt-2">
-                        <label class="text-secondary fw-semibold">Firstname</label>
+                        <label class="text-gray fw-semibold">Firstname</label>
                         <input type="text"
                             class="form-control"
                             name="firstname"
                             value="<?= $user['user_firstname'] ?>">
                     </div>
 
-                    <div class="col-md-12 mt-2">
-                        <label class="text-secondary fw-semibold">Lastname</label>
+                    <div class="col-md-12">
+                        <label class="text-gray fw-semibold">Lastname</label>
                         <input type="text"
                             class="form-control"
                             name="lastname"
                             value="<?= $user['user_lastname'] ?>">
                     </div>
 
-                    <div class="col-md-6 mt-2">
-                        <label class="text-secondary fw-semibold">Date of birth</label>
+                    <div class="col-md-6">
+                        <label class="text-gray fw-semibold">Date of birth</label>
                         <input type="text"
                             class="form-control text-muted"
                             readonly
                             value="<?= $user['user_dob'] ?>">
                     </div>
 
-                    <div class="col-md-6 mt-2">
-                        <label class="text-secondary fw-semibold ">Phone No.</label>
+                    <div class="col-md-6">
+                        <label class="text-gray fw-semibold ">Phone No.</label>
                         <input type="text"
                             class="form-control text-muted  "
                             readonly
@@ -113,20 +113,20 @@ if (!isset($_SESSION['user_id'])) {
 
                     <div class="col-md-12">
                         <div class="d-flex mt-2">
-                            <hr class="flex-grow-1 text-secondary">
-                            <span class="text-secondary fw-semibold text-center px-3">Address</span>
-                            <hr class="flex-grow-1 text-secondary">
+                            <hr class="flex-grow-1 text-gray">
+                            <span class="text-gray fw-semibold text-center px-3">Address</span>
+                            <hr class="flex-grow-1 text-gray">
                         </div>
                         <textarea name="address" class="form-control mt-2"><?= $user['user_address']; ?></textarea>
-                        <hr class="text-secondary">
+                        <hr class="text-gray">
                     </div>
 
                     <div class="text-center">
-                        <button class="btn btn-dark text-white m-2">Update</button>
+                        <button class="btn btn-info fw-semibold text-white mb-2">UPDATE</button>
                     </div>
                 </div>
             </div>
-            <p class="text-center mt-2">Want to change password? <a href="change_password.php?id=<?= $user['user_id']; ?>">Click here!</a></p>
+            <p class="text-center text-gray mt-2">Want to change password? <a href="change_password.php?id=<?= $user['user_id']; ?>">Click here!</a></p>
         </form>
     </section>
     <?php include('footer.php'); ?>

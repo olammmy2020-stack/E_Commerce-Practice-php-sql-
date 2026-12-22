@@ -1,7 +1,16 @@
 
         body {
             font-family: Arial, sans-serif;
-            background: #f5f6f6;
+
+              background: linear-gradient(
+                135deg,
+                #000000,
+                #07223b
+                    );
+            min-height: 100vh;
+            margin: 0;
+
+             background-attachment: fixed;
         }
 
         .navbar {
@@ -75,12 +84,32 @@
             flex: 1;
         }
 
-        .bg-dark-blue{
-            background-color: #879cb9;
+        .bg-blue{
+            background-color: #b5d4ff;
         }
 
-        .bg-blue{
-            background-color: #47576e;
+        .shadow-blue{
+            box-shadow: 0px 2px 10px 0px #9bd3eb;
+        }
+
+        .btn-sign-in{
+            transition: 0.3s;
+        }
+
+        .btn-sign-in:hover{
+            transform: translateY(-6px);
+        }
+
+        .bg-dark-blue{
+            background: linear-gradient(
+            100deg,
+            #051f38,     
+            #000000
+            );
+        }
+
+        .text-gray{
+            color: #CBD5E1;
         }
 
         .btn-sign-up{

@@ -9,83 +9,78 @@
     <link href="img/icon.png" type="image/png" rel="icon">
 </head>
 
-<body>
+<body class="bg-gray">
     <?php include('nav.php'); ?>
     <section>
         <form action="function/check_register.php" method="POST">
-            <?php
-            if (isset($_SESSION['used'])) {
-                echo '
-                        <div class="container mt-2 col-md-8 col-11">
-                            <div class="alert alert-danger fw-semibold alert-dismissible" role="alert" id="myAlert">
-                                    This username, email or phone are already used. Please, try again.
-                                <button class="btn-close" data-bs-dismiss="alert"></button>
-                            </div>
-                        </div>
-                    ';
-                unset($_SESSION['used']);
-            }
+            <div class="container d-flex justify-content-center">
+                <div class="col-md-6 col-11 bg-dark-blue border border-info border-2 rounded mt-3 mb-3 p-3 shadow-blue">
+                    <div class="row m-2 g-3">
+                        <h1 class="text-center fw-bolder text-white ">REGISTRATION</h1>
+                        <?php
+                            if (isset($_SESSION['used'])) {
+                                echo '
+                                            <div class="alert alert-danger fw-semibold alert-dismissible" role="alert" id="myAlert">
+                                                    This username, email or phone are already used. Please, try again.
+                                                <button class="btn-close" data-bs-dismiss="alert"></button>
+                                            </div>
+                                      ';
+                                unset($_SESSION['used']);
+                            }
 
-            if (isset($_SESSION['failed'])) {
-                echo '
-                        <div class="container mt-2 col-md-8 col-11">
-                            <div class="alert alert-success fw-semibold alert-dismissible" role="alert" id="myAlert">
-                                    Somethings not right. Please, try again.
-                                <button class="btn-close" data-bs-dismiss="alert"></button>
-                            </div>
-                        </div>
-                    ';
-                unset($_SESSION['failed']);
-            }
-            ?>
-            <div class="container col-md-8 shadow-aqua flex-column flex-md-row border rounded bg-dark-blue mt-3 d-flex mb-3 bg-gradient col-11">
-                <!-- Right -->
-                <div class="col-md-6 bg-white rounded mt-3 mb-3 p-3">
-                    <div class="row m-2">
-                        <h1 class="text-center text-dark">REGISTRATION</h1>
+                            if (isset($_SESSION['failed'])) {
+                                echo '
+                                            <div class="alert alert-success fw-semibold alert-dismissible" role="alert" id="myAlert">
+                                                    Somethings not right. Please, try again.
+                                                <button class="btn-close" data-bs-dismiss="alert"></button>
+                                            </div>
+                                      ';
+                                unset($_SESSION['failed']);
+                            }
+                            ?>
                         <div class="col-md-6">
-                            <label for="username" class="fw-semibold text-muted">Username</label>
+                            <label for="username" class="fw-semibold text-gray">Username</label>
                             <input type="text"
                                 class="form-control"
                                 name="username"
-                                placeholder="Example123"
+                                placeholder="Enter username"
                                 id="username"
                                 required>
                         </div>
 
                         <div class="col-md-6">
-                            <label for="email" class="fw-semibold text-muted">Email address</label>
+                            <label for="email" class="fw-semibold text-gray">Email address</label>
                             <input type="email"
                                 class="form-control"
                                 name="email"
-                                placeholder="Example123@gmail.com"
+                                placeholder="Enter email address"
                                 pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{3,}$"
                                 id="email"
                                 required>
                         </div>
 
                         <div class="col-md-12">
-                            <label for="firstname" class="fw-semibold text-muted">First name</label>
+                            <label for="firstname" class="fw-semibold text-gray">First name</label>
                             <input type="text"
                                 class="form-control"
                                 name="firstname"
-                                placeholder="John"
+                                placeholder="Enter first name"
                                 id="firstname"
                                 required>
                         </div>
 
                         <div class="col-md-12">
-                            <label for="lastname" class="fw-semibold text-muted">Last name</label>
+                            <label for="lastname" class="fw-semibold text-gray">Last name</label>
                             <input type="text"
                                 class="form-control "
                                 name="lastname"
-                                placeholder="Doe"
+                                placeholder="Enter last name"
                                 id="lastname"
                                 required>
                         </div>
 
                         <div class="col-md-6">
-                            <label for="dob" class="fw-semibold text-muted">Date of birth</label>
+                            <label for="dob" class="fw-semibold text-gray">Date of birth</label>
                             <input type="date"
                                 class="form-control"
                                 name="dob"
@@ -93,7 +88,7 @@
                         </div>
 
                         <div class="col-md-6">
-                            <label for="phone" class="fw-semibold text-muted">Phone No.</label>
+                            <label for="phone" class="fw-semibold text-gray">Phone No.</label>
                             <input type="tel"
                                 class="form-control"
                                 name="phone"
@@ -106,18 +101,19 @@
 
                         <div class="col-md-12">
                             <div class="d-flex mt-2">
-                                <hr class="text-dark flex-grow-1">
-                                <span class="text-dark text-center px-3 text-muted fw-semibold">Address</span>
-                                <hr class="text-dark flex-grow-1">
+                                <hr class="text-white flex-grow-1">
+                                <span class="text-center px-3 text-gray fw-semibold">Address</span>
+                                <hr class="text-white flex-grow-1">
                             </div>
                             <textarea type="text"
                                 class="form-control mt-2"
-                                name="address"></textarea>
-                            <hr class="text-dark">
+                                name="address"
+                                placeholder="Enter address"></textarea>
+                            <hr class="text-white">
                         </div>
 
                         <div class="col-md-6">
-                            <label for="password" class="fw-semibold text-muted">Password</label>
+                            <label for="password" class="fw-semibold text-gray">Password</label>
                             <input type="password"
                                 class="form-control"
                                 name="password"
@@ -129,12 +125,12 @@
                             <!-- show password -->
                             <div class="form-check">
                                 <input type="checkbox" class="form-check-input" id="showPassword">
-                                <label for="showPassword" class="form-check-label fw-semibold text-muted">Show password</label>
+                                <label for="showPassword" class="form-check-label fw-semibold text-gray">Show password</label>
                             </div>
                         </div>
 
                         <div class="col-md-6">
-                            <label for="Confirmpassword" class="fw-semibold text-muted">Confirm Password</label>
+                            <label for="Confirmpassword" class="fw-semibold text-gray">Confirm Password</label>
                             <input type="password"
                                 class="form-control"
                                 name="password"
@@ -148,21 +144,15 @@
                         <div class="text-center m-2" id="Msg"></div>
 
                         <div class="text-center mt-2">
-                            <button class="btn btn-dark" id="Submit">Create Account</button>
+                            <button class="btn btn-info text-white fw-semibold register-btn" id="Submit">CREATE ACCOUNT</button>
                         </div>
-                    </div>
-                </div>
-                <!-- Right -->
-                <div class="d-flex justify-content-center align-items-center col-md-6">
-                    <div class="text-center">
-                        <h1 class="text-light">Welcome to our family!</h1>
-                        <p class="text-light-emphasis">We're always welcoming new members.</p>
-                        <p class="text-light-emphasis">Thanks for support us!</p>
-                        <a href="login.php" class="btn border border-1 border-dark rounded-pill btn-sign-up mt-2">SIGN-IN</a>
                     </div>
                 </div>
             </div>
         </form>
+        <div class="text-center">
+            <p class="text-gray fw-semibold">Already have an account? <a href="login.php">SIGN-UP</a></p>
+        </div>
     </section>
     <?php include('footer.php'); ?>
     <script>
@@ -197,6 +187,8 @@
             });
 
         });
+
+    
     </script>
 </body>
 

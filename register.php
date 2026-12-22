@@ -40,13 +40,13 @@
             ?>
             <div class="container col-md-8 shadow-aqua flex-column flex-md-row border rounded bg-dark-blue mt-3 d-flex mb-3 bg-gradient col-11">
                 <!-- Right -->
-                <div class="col-md-6 bg-white rounded mt-3 mb-3">
+                <div class="col-md-6 bg-white rounded mt-3 mb-3 p-3">
                     <div class="row m-2">
-                        <h1 class="text-center text-dark">Registration</h1>
+                        <h1 class="text-center text-dark">REGISTRATION</h1>
                         <div class="col-md-6">
-                            <label for="username" class="">Username</label>
+                            <label for="username" class="fw-semibold text-muted">Username</label>
                             <input type="text"
-                                class="form-control" +
+                                class="form-control"
                                 name="username"
                                 placeholder="Example123"
                                 id="username"
@@ -129,7 +129,7 @@
                             <!-- show password -->
                             <div class="form-check">
                                 <input type="checkbox" class="form-check-input" id="showPassword">
-                                <label for="showPassword" class="form-check-label">Show password</label>
+                                <label for="showPassword" class="form-check-label fw-semibold text-muted">Show password</label>
                             </div>
                         </div>
 
@@ -148,7 +148,7 @@
                         <div class="text-center m-2" id="Msg"></div>
 
                         <div class="text-center mt-2">
-                            <button class="btn btn-dark" id="Submit">Register</button>
+                            <button class="btn btn-dark" id="Submit">Create Account</button>
                         </div>
                     </div>
                 </div>
@@ -158,10 +158,10 @@
                         <h1 class="text-light">Welcome to our family!</h1>
                         <p class="text-light-emphasis">We're always welcoming new members.</p>
                         <p class="text-light-emphasis">Thanks for support us!</p>
+                        <a href="login.php" class="btn border border-1 border-dark rounded-pill btn-sign-up mt-2">SIGN-IN</a>
                     </div>
                 </div>
             </div>
-            <p class="text-center">Already have an account? <a href="login.php">Sign-in!</a></p>
         </form>
     </section>
     <?php include('footer.php'); ?>

@@ -61,18 +61,19 @@
                     session_destroy();
                 }
         ?>
-       <div class="container d-flex col-md-8 flex-column flex-md-row border rounded shadow-aqua mt-3 bg-dark-blue p-4 bg-gradient col-11">
+       <div class="container d-flex col-md-8 flex-column flex-md-row border-0 rounded shadow-aqua mt-3 bg-dark-blue p-4 bg-gradient col-11">
         <!-- Left -->
             <div class="col-md-5 d-flex justify-content-center align-items-center">
                 <div class="text-center">
                     <h1 class="text-light mt-4">Welcome back!</h1>
                     <p class="text-light-emphasis">We're happy to see you again.</p>
                     <p><i class="fa-solid fa-face-smile text-light-emphasis"></i></p>
+                    <a href="register.php" class="btn mt-2 border border-1 border-dark rounded-pill btn-sign-up">SIGN-UP</a>
                 </div>
             </div>
        <!-- Right -->
-            <div class="container bg-wFite rounded col-md-7">
-                <h1 class="text-center text-dark mt-2">Log-in</h1>
+            <div class="container bg-white rounded col-md-5 p-3">
+                <h1 class="text-center text-dark mt-2">LOG-IN</h1>
                 <?php 
                     if(isset($_SESSION['fail'])){
                         echo'
@@ -130,7 +131,6 @@
                 </div>
             </div>
         </div>
-       <p class="text-center mt-3">Don't have an account? <a href="register.php">Sign-up</a></p>
     </form>
 </section>
 <!-- Footer -->

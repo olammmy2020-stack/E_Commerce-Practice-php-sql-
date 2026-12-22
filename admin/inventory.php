@@ -41,7 +41,7 @@
 
             <main class="container-fluid p-4">
 
-                <h1 class="fw-bolder">INVERTORY</h1>
+                <h1 class="fw-bolder">INVENTORY</h1>
 
                 <hr>
 

@@ -20,24 +20,24 @@ if (!isset($_SESSION['payment'])) {
     include('nav.php');
     ?>
     <section>
-        <div class="container rounded col-md-2 mt-3 mb-3 shadow-aqua col-11">
+        <div class="container rounded col-md-2 mt-3 mb-3 shadow-blue border border-1 border-info col-11 p-4">
             <div class="d-flex justify-content-center text-center">
                 <h1 class="bg-success-subtle mt-3 p-3 rounded-circle border border-success border-3">
                     <i class="fa-solid fa-check text-success" style="font-size: 100px"></i>
                 </h1>
             </div>
             <h5 class="fw-bolder text-success text-center">Payment Completed!</h5>
-            <div class="text-center text-secondary">
+            <div class="text-center text-gray">
                 Payment is completed.
             </div>
-            <div class="text-center text-secondary">
+            <div class="text-center text-gray">
                 Your order is been sent.
             </div>
-            <div class="text-center text-secondary">
+            <div class="text-center text-gray">
                 The recipt has already sent to your email.
             </div>
             <div class="text-center p-3">
-                <a href="product.php" class="btn btn-dark">Go back</a>
+                <a href="product.php" class="btn btn-info text-white fw-semibold">BACK</a>
             </div>
         </div>
     </section>

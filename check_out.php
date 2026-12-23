@@ -17,11 +17,11 @@
     <section>
         <form action="function/confirm_check_out.php" method="POST">
             <div class="container mt-3 d-flex flex-column flex-md-row mb-3">
-                <div class="container col-md-8 rounded me-3 mt-2 shadow-aqua">
-                    <h1 class="text-start mt-3">Shipping / Payment</h1>
+                <div class="container col-md-8 rounded me-3 mt-2 shadow-blue bg-dark-blue border border-1 border-info">
+                    <h1 class="text-start text-white mt-3">SHIPPING / PAYMENT</h1>
                     <hr>
-                    <div class="row g-2 mb-3">
-                        <h3 class="text-center text-muted">Shipping Address</h3>
+                    <div class="row g-3 m-3">
+                        <h3 class="text-center text-white">SHIPPING ADDRESS</h3>
                         <div class="col-md-12">
                             <input type="text"
                                 class="form-control rounded-pill"
@@ -73,14 +73,14 @@
                                 required>
                         </div>
 
-                        <hr>
+                        <hr class="text-gray">
 
-                        <h3 class="text-center text-muted">
-                            Card information
+                        <h3 class="text-center text-white">
+                            CARD INFORMATION
                         </h3>
 
                         <div class="col-md-12">
-                            <label class="text-muted fw-semibold">Card holder name</label>
+                            <label class="text-gray fw-semibold">Card holder name</label>
                             <input type="text"
                                 class="form-control rounded-pill"
                                 placeholder="John Doe."
@@ -89,7 +89,7 @@
                         </div>
 
                         <div class="col-md-12">
-                            <label class="text-muted fw-semibold">Card Number</label>
+                            <label class="text-gray fw-semibold">Card Number</label>
                             <input type="text"
                                 class="form-control rounded-pill"
                                 placeholder="1234-5678-9191-1121"
@@ -99,7 +99,7 @@
                         </div>
 
                         <div class="col-6">
-                            <label class="text-muted fw-semibold">Expiration Date</label>
+                            <label class="text-gray fw-semibold">Expiration Date</label>
                             <input type="text"
                                 class="form-control rounded-pill"
                                 placeholder="MM/YY"
@@ -109,7 +109,7 @@
                         </div>
 
                         <div class="col-6">
-                            <label class="text-muted fw-semibold">CVV</label>
+                            <label class="text-gray fw-semibold">CVV</label>
                             <input type="text"
                                 class="form-control rounded-pill"
                                 placeholder="123"
@@ -121,8 +121,8 @@
                     </div>
                 </div>
                 <!-- Order summary -->
-                <div class="container col-md-4  rounded mt-2 d-flex flex-column shadow-aqua">
-                    <h1 class="text-center mt-3">Order summary</h1>
+                <div class="container col-md-4  rounded mt-2 d-flex flex-column shadow-blue bg-dark-blue border border-1 border-info">
+                    <h1 class="text-center mt-3 text-white">ORDER SUMMARY</h1>
                     <hr>
                     <?php
                     $sql = "SELECT * FROM cart_tb,product_tb WHERE cart_tb.product_id = product_tb.product_id AND cart_tb.user_id =" . $_SESSION['user_id'];
@@ -136,7 +136,7 @@
                     $WHT = 0;
                     while ($row = $query->fetch_assoc()) {
                     ?>
-                        <div class="container table-responsive">
+                        <div class="container table-responsive rounded bg-white">
                             <table class="table table-borderless">
                                 <tr>
                                     <td class="text-secondary text-center "> <?= $i++; ?>. </td>
@@ -156,34 +156,34 @@
                             ?>
                             </table>
                         </div>
-                        <hr>
+                        <hr class="text-gray">
                         <div class="mt-auto">
-                            <div class="container col-md-12 text-muted">
+                            <div class="container col-md-12 text-gray">
                                 <span>Subtotal</span>
                                 <span class="float-end"> ฿<?= number_format($total) ?> </span>
                             </div>
 
-                            <div class="container col-md-12 text-muted">
+                            <div class="container col-md-12 text-gray">
                                 <span>Shipping</span>
                                 <span class="float-end text-success"> <i class="fa-solid fa-truck-fast"></i> Free </span>
                             </div>
 
-                            <div class="container col-md-12 text-muted">
+                            <div class="container col-md-12 text-gray">
                                 <span>Tax</span>
                                 <span class="float-end"> ฿<?= number_format($tax) ?> </span>
                             </div>
 
-                            <div class="container col-md-12 text-muted">
+                            <div class="container col-md-12 text-gray">
                                 <span>Withholding Tax</span>
                                 <span class="float-end"> ฿<?= number_format($WHT) ?> </span>
                             </div>
 
-                            <hr>
+                            <hr class="text-gray">
 
-                            <h1 class="">฿<?= number_format($total_price) ?></h1>
+                            <h1 class="text-white">฿<?= number_format($total_price) ?></h1>
 
                             <div class="text-end m-2 ">
-                                <button type="submit" class="btn btn-dark text-white fw-semibold">Confirm</button>
+                                <button type="submit" class="btn btn-info text-white fw-semibold">CONFIRM</button>
                             </div>
 
                         </div>

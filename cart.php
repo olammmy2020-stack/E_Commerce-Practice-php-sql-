@@ -53,13 +53,13 @@
                     unset($_SESSION['notenough']);
                 }
                 ?>
-                <div class="bg-info rounded-top container">
-                    <h1 class="text-light text-center p-3">Cart</h1>
+                <div class="bg-dark-blue border shadow-blue rounded-top container">
+                    <h1 class="text-light text-center p-3 fw-bolder">CART</h1>
                 </div>
                 <?php if ($query->num_rows == 0) { ?>
-                    <h1 class="fw-bolder mt-5 text-center">Your cart is empty.</h1>
+                    <h1 class="fw-bolder mt-5 text-center text-gray">Your cart is empty.</h1>
                 <?php } else { ?>
-                    <table class="table table-borderless shadow-aqua">
+                    <table class="table table-borderless shadow-blue">
                         <tr class="text-center">
                             <th scope="col">No.</th>
                             <th scope="col">Image</th>
@@ -103,12 +103,12 @@
                             <th><?= $total_qty ?></th>
                             <th>฿<?= number_format($total) ?></th>
                             <th>
-                                <button type="submit" class="btn btn-dark fw-semibold">Update cart</button>
+                                <button type="submit" class="btn btn-dark fw-semibold">UPDATE CART</button>
                             </th>
                         </tr>
                     </table>
                     <div class="text-center m-2">
-                        <a href="check_out.php" class="btn btn-info fw-semibold text-white mt-2 " onclick="return confirm('Confirm to check out?')">Check out</a>
+                        <a href="check_out.php" class="btn btn-info fw-semibold text-white mt-2 ">CHECK OUT</a>
                     </div>
                 <?php } ?>
             </div>

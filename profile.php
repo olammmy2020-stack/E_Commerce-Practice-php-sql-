@@ -48,7 +48,7 @@ if (!isset($_SESSION['user_id'])) {
         }
         ?>
         <form action="function/update_profile.php" method="POST" enctype="multipart/form-data">
-            <div class="container mt-3 border border-2 border-info col-11 rounded shadow-blue col-md-5">
+            <div class="container mt-3 border border-2 border-info col-11 rounded shadow-blue bg-dark-blue col-md-5">
                 <div class="row m-3 g-3">
                 <h1 class="text-center text-white fw-bolder">PROFILE</h1>
                     <div class="text-center ">

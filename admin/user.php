@@ -34,7 +34,7 @@ if (isset($_REQUEST['id']) && $_REQUEST['s']) {
     $query_active = mysqli_query($conn, $sql_active);
     $active = mysqli_fetch_assoc($query_active);
 
-    $sql_ban = "SELECT COUNT(*) AS ban FROM user_tb WHERE status_id =8";
+    $sql_ban = "SELECT COUNT(*) AS ban FROM user_tb WHERE status_id = 8";
     $query_ban = mysqli_query($conn, $sql_ban);
     $ban = mysqli_fetch_assoc($query_ban);
 
